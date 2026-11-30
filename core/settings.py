@@ -45,7 +45,7 @@ INSTALLED_APPS = [
     'mail_templated',
     'rest_framework',
     'rest_framework.authtoken',
-
+    'django_celery_beat',
 ]
 
 MIDDLEWARE = [
@@ -164,5 +164,10 @@ EMAIL_USE_TLS = False
 EMAIL_USE_SSL = False
 DEFAULT_FROM_EMAIL = 'admin@admin.com'
 
-
+CELERY_BROKER_URL = "redis://redis:6379/0"
+CELERY_RESULT_BACKEND = "redis://redis:6379/0"
+CELERY_ACCEPT_CONTENT = ["json"]
+CELERY_TASK_SERIALIZER = "json"
+CELERY_RESULT_SERIALIZER = "json"
+CELERY_TIMEZONE = "Asia/Tehran"
 

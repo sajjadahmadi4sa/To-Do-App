@@ -10,3 +10,6 @@ pytest
 pytest-django
 flake8
 faker
+celery
+redis
+django-celery-beat
