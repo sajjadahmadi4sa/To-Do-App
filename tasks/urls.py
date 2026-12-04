@@ -10,6 +10,6 @@ urlpatterns = [
     path('delete/<int:pk>/', views.DeleteTaskView.as_view(), name='delete_task'),
     path('edit/<int:pk>/', views.EditTaskView.as_view(), name='edit_task'),
     path('api/v1/',include('tasks.api.v1.urls')),
-
+    path("api/weather/",views.WeatherAPIView.as_view(), name="weather-api"),
     
 ]
