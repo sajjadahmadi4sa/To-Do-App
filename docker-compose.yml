@@ -1,3 +1,4 @@
+
 services:
   backend:
     build: .
@@ -10,6 +11,8 @@ services:
     environment:
       - SECRET_KEY=test
       - DEBUG=True
+    env_file:
+      - .env
     depends_on:
       - smtp4dev
       - redis
@@ -34,6 +37,7 @@ services:
     ports:
       - "6380:6379"
     command: redis-server --save 60 1 --loglevel warning
+
   worker:
     build: .
     command: celery -A core worker --loglevel=info
@@ -43,6 +47,7 @@ services:
       - backend
       - redis
     restart: always
+
   beat:
     build: .
     command: celery -A core beat -l info --scheduler django_celery_beat.schedulers:DatabaseScheduler
@@ -52,5 +57,6 @@ services:
       - backend
       - redis
     restart: always
+
 volumes:
   smtp4dev-data:

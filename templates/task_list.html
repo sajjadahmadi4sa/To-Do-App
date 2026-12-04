@@ -183,12 +183,73 @@
     transform: translateY(-2px);
     box-shadow: 0 6px 15px rgba(239, 68, 68, 0.25);
 }
+
+
+.weather-card {
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+.weather-card h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.weather-temperature {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.weather-description {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.weather-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.weather-error {
+    font-size: 14px;
+    color: #ffe0e0;
+}
+
+
+
     </style>
 </head>
 
 <body>
 
 <div class="container">
+
+<div class="weather-card">
+    <h2>🌤 Weather in <span id="weather-city">Loading...</span></h2>
+
+    <div class="weather-temperature" id="weather-temperature">
+        ...
+    </div>
+
+    <div class="weather-description" id="weather-description">
+        Loading weather...
+    </div>
+
+    <div class="weather-details">
+        <span>🌡 Feels like: <span id="weather-feels">-</span></span>
+        <span>💧 Humidity: <span id="weather-humidity">-</span></span>
+        <span>💨 Wind: <span id="weather-wind">-</span></span>
+    </div>
+
+    <p class="weather-error" id="weather-error"></p>
+</div>
 
     <div class="header">
         <h1>My Tasks</h1>
@@ -252,4 +313,47 @@
     </button>
 </form>
 </body>
+
+<script>
+async function loadWeather() {
+    const errorElement = document.getElementById("weather-error");
+
+    try {
+        const response = await fetch("/api/weather/");
+
+        if (!response.ok) {
+            throw new Error("Weather API request failed");
+        }
+
+        const data = await response.json();
+
+        document.getElementById("weather-city").textContent = data.city;
+        document.getElementById("weather-temperature").textContent =
+            `${data.temperature} °C`;
+
+        document.getElementById("weather-description").textContent =
+            data.description;
+
+        document.getElementById("weather-feels").textContent =
+            `${data.feels_like} °C`;
+
+        document.getElementById("weather-humidity").textContent =
+            `${data.humidity}%`;
+
+        document.getElementById("weather-wind").textContent =
+            `${data.wind_speed} m/s`;
+
+    } catch (error) {
+        errorElement.textContent =
+            "Unable to load weather information.";
+
+        console.error("Weather error:", error);
+    }
+}
+
+loadWeather();
+</script>
+</body>
+</html>
+
 </html>
