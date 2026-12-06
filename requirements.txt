@@ -15,3 +15,4 @@ redis
 django-celery-beat
 requests
 django-redis
+gunicorn
