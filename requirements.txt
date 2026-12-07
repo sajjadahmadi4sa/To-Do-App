@@ -16,3 +16,4 @@ django-celery-beat
 requests
 django-redis
 gunicorn
+psycopg[binary]
