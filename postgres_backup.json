@@ -1,0 +1,16 @@
+[
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$4Ijl5zxDt7DQoXBU81ad8a$ZhkdNrBPg1YMEBXwEqv8Yn7uxGkH8UdZRg8/1Yyxndo=",
+    "last_login": "2026-12-07T15:30:12.660Z",
+    "is_superuser": false,
+    "email": "sajjad@gmail.com",
+    "is_active": true,
+    "is_staff": false,
+    "is_verified": false,
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]

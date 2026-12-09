@@ -1,0 +1,487 @@
+[
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$Y4ujS46TI5MCH6sLvFywif$RnvgTedGoKXkl+KCg1csi9nXxeLGGWJ7/+llpq3Ligo=",
+    "last_login": "2026-10-28T11:32:53.576Z",
+    "is_superuser": true,
+    "email": "admin@admin.com",
+    "is_active": true,
+    "is_staff": true,
+    "is_verified": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$sU9Z6vYManf3NkoAtHgeJ1$5xUz0Tnr/3GeYFm78ozKtEDHX5cYYdksnRUMprCOAMM=",
+    "last_login": "2026-12-04T13:56:07.188Z",
+    "is_superuser": true,
+    "email": "sajjadahmadi4sa@gmail.com",
+    "is_active": true,
+    "is_staff": true,
+    "is_verified": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$1bNkr3PrY2sZlmb7UWF912$7Oh/FLHkwQKdKq9ak8XY5K2lHdLtEz3h+L5hdy5KBn0=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "ahmadir@example.com",
+    "is_active": true,
+    "is_staff": false,
+    "is_verified": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$IkVCTizBwYrxpFNW1C6mQE$LeLDGugJ4KShDRzLIeryv7nsd5z+4zcIFPlR8rnskc0=",
+    "last_login": "2026-11-11T10:49:10.371Z",
+    "is_superuser": false,
+    "email": "sajjad@example.com",
+    "is_active": true,
+    "is_staff": false,
+    "is_verified": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$uoMONFEmNSBFBLwkQGdRyS$FgHwvho8z37QIW5SgHOx60S5iPxsWvKyyIMFyoae0Iw=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "sajjadahmadi@example.com",
+    "is_active": true,
+    "is_staff": false,
+    "is_verified": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$x0Csb6E7tRNv2ucgKUKLtG$5w+xs8Uv7/7R0wC7KFe8K3dzEwJL9MXyPyTMKwAGfX0=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "johnsonandrew@example.net",
+    "is_active": true,
+    "is_staff": false,
+    "is_verified": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$FG28vF5Q4VrpK9pF66nDQp$Lp0IDHDJMoWxl6ZrfOE/pKiG23g24jDP6uTh3MGoksY=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "richarddavis@example.net",
+    "is_active": true,
+    "is_staff": false,
+    "is_verified": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$zVhrMDWFgsV4ZpmDL65ARE$td1ueAKKHBnx2SqTUPVZCSnFt3sZwdZOYUPLrrlia5s=",
+    "last_login": "2026-11-30T13:17:39.801Z",
+    "is_superuser": true,
+    "email": "sajjadahmadi@gmail.com",
+    "is_active": true,
+    "is_staff": true,
+    "is_verified": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 12,
+  "fields": {
+    "author": [
+      "johnsonandrew@example.net"
+    ],
+    "title": "Let boy eye weight outside nor.",
+    "status": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 13,
+  "fields": {
+    "author": [
+      "johnsonandrew@example.net"
+    ],
+    "title": "Similar than little city right idea stop.",
+    "status": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 14,
+  "fields": {
+    "author": [
+      "johnsonandrew@example.net"
+    ],
+    "title": "Share know whom method better.",
+    "status": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 18,
+  "fields": {
+    "author": [
+      "richarddavis@example.net"
+    ],
+    "title": "Name establish garden democratic.",
+    "status": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 19,
+  "fields": {
+    "author": [
+      "richarddavis@example.net"
+    ],
+    "title": "Serious pass dog accept available.",
+    "status": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 22,
+  "fields": {
+    "author": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "title": "django",
+    "status": false
+  }
+},
+{
+  "model": "django_celery_beat.intervalschedule",
+  "pk": 1,
+  "fields": {
+    "every": 10,
+    "period": "minutes"
+  }
+},
+{
+  "model": "django_celery_beat.intervalschedule",
+  "pk": 2,
+  "fields": {
+    "every": 5,
+    "period": "seconds"
+  }
+},
+{
+  "model": "django_celery_beat.crontabschedule",
+  "pk": 1,
+  "fields": {
+    "minute": "0",
+    "hour": "4",
+    "day_of_month": "*",
+    "month_of_year": "*",
+    "day_of_week": "*",
+    "timezone": "Asia/Tehran"
+  }
+},
+{
+  "model": "django_celery_beat.periodictasks",
+  "pk": 1,
+  "fields": {
+    "last_update": "2026-12-06T15:56:38.184Z"
+  }
+},
+{
+  "model": "django_celery_beat.periodictask",
+  "pk": 1,
+  "fields": {
+    "name": "celery.backend_cleanup",
+    "task": "celery.backend_cleanup",
+    "interval": null,
+    "crontab": 1,
+    "solar": null,
+    "clocked": null,
+    "args": "[]",
+    "kwargs": "{}",
+    "queue": null,
+    "exchange": null,
+    "routing_key": null,
+    "headers": "{}",
+    "priority": null,
+    "expires": null,
+    "expire_seconds": 43200,
+    "one_off": false,
+    "start_time": null,
+    "enabled": true,
+    "last_run_at": "2026-12-09T00:30:00.009Z",
+    "total_run_count": 5,
+    "date_changed": "2026-12-09T00:30:15.058Z",
+    "description": ""
+  }
+},
+{
+  "model": "django_celery_beat.periodictask",
+  "pk": 2,
+  "fields": {
+    "name": "Delete Completed Tasks After 10 Minutes",
+    "task": "tasks.tasks.delete_completed_tasks",
+    "interval": 1,
+    "crontab": null,
+    "solar": null,
+    "clocked": null,
+    "args": "[]",
+    "kwargs": "{}",
+    "queue": null,
+    "exchange": null,
+    "routing_key": null,
+    "headers": "{}",
+    "priority": null,
+    "expires": null,
+    "expire_seconds": null,
+    "one_off": false,
+    "start_time": null,
+    "enabled": true,
+    "last_run_at": "2026-12-09T08:31:01.936Z",
+    "total_run_count": 428,
+    "date_changed": "2026-12-09T08:31:17.088Z",
+    "description": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-11-11T10:32:27.067Z",
+    "user": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "3",
+    "object_repr": "sajjad@admin.com",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-11-11T10:36:38.302Z",
+    "user": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "6",
+    "object_repr": "sajjad@example.com",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-11-11T10:39:48.487Z",
+    "user": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "7",
+    "object_repr": "sajjad@example.com",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-11-11T10:41:28.606Z",
+    "user": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "8",
+    "object_repr": "sajjad@example.com",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-11-11T10:41:59.385Z",
+    "user": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "2",
+    "object_repr": "sajjad@gmail.com",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-11-11T10:42:36.891Z",
+    "user": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "9",
+    "object_repr": "sajjad@example.com",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-11-11T10:48:06.536Z",
+    "user": [
+      "sajjadahmadi4sa@gmail.com"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "10",
+    "object_repr": "sajjad@example.com",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-11-30T13:19:33.858Z",
+    "user": [
+      "sajjadahmadi@gmail.com"
+    ],
+    "content_type": [
+      "django_celery_beat",
+      "intervalschedule"
+    ],
+    "object_id": "1",
+    "object_repr": "every 10 minutes",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-11-30T13:19:59.754Z",
+    "user": [
+      "sajjadahmadi@gmail.com"
+    ],
+    "content_type": [
+      "django_celery_beat",
+      "periodictask"
+    ],
+    "object_id": "2",
+    "object_repr": "Delete Completed Tasks After 10 Minutes: every 10 minutes",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-11-30T13:28:55.777Z",
+    "user": [
+      "sajjadahmadi@gmail.com"
+    ],
+    "content_type": [
+      "django_celery_beat",
+      "intervalschedule"
+    ],
+    "object_id": "2",
+    "object_repr": "every 5 seconds",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-11-30T13:33:48.044Z",
+    "user": [
+      "sajjadahmadi@gmail.com"
+    ],
+    "content_type": [
+      "django_celery_beat",
+      "periodictask"
+    ],
+    "object_id": "2",
+    "object_repr": "Delete Completed Tasks After 10 Minutes: every 5 seconds",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Interval Schedule\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-11-30T13:34:05.246Z",
+    "user": [
+      "sajjadahmadi@gmail.com"
+    ],
+    "content_type": [
+      "django_celery_beat",
+      "periodictask"
+    ],
+    "object_id": "2",
+    "object_repr": "Delete Completed Tasks After 10 Minutes: every 10 minutes",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Interval Schedule\"]}}]"
+  }
+}
+]
